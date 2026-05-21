@@ -39,9 +39,9 @@ Current mapping between folders and figures:
 
 ## Supplementary data files
 
-The `Supplementary_Data_Files/` directory contains LAMMPS input files for the systems studied in the manuscript, including methane blend combustion, biofuel additive oxidation, propargyl radical self reaction, MHJ coal pyrolysis and Miller-Strecker type amino acid formation.
+The `Supplementary_Data_Files/` directory contains LAMMPS input files for the systems studied in the manuscript, including methane-blend combustion, biofuel additive oxidation, propargyl radical self-reaction, MHJ coal pyrolysis and spontaneous amino-acid formation under early earth conditions.
 
-Large trajectory files and the full ReactDP training data set are not included in this repository.
+The full ReactDP training data set are not included in this repository.
 
 ## Data availability
 
