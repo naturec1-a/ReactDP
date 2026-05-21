@@ -49,6 +49,10 @@ The full ReactDP training data set and other large archived data are deposited s
 
 Zenodo DOI: [to be added]
 
+## License
+
+The model file, source data and supplementary input files in this repository are released under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
 ## Citation
 
 If you use the model file, source data or supplementary input files provided in this repository, please cite the associated manuscript.
